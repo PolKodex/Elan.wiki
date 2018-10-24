@@ -1,3 +1,6 @@
+## Overview
+The Elan app is created to connect people around the world using a nice-looking, easy-to-use and intuitive website. Elan allows you to quickly chat with your friends as well as browsing posts your friens and adding your posts.
+
 ## Application Architecture
 ![Architecture](https://image.ibb.co/djU3iA/architecture.png)
 
