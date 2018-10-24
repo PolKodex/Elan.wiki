@@ -5,6 +5,7 @@ The Elan app is created to connect people around the world using a nice-looking,
 ![Architecture](https://image.ibb.co/djU3iA/architecture.png)
 
 ## Use Case Diagram
+![use case diagram](https://image.ibb.co/eyWKqq/Screenshot-41.png)
 
 ## UI mockup
 ![Mockup](https://image.ibb.co/njGwLq/pobrane.png)
