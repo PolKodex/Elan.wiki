@@ -1,7 +1,5 @@
 # Welcome to the Elan wiki!
 
-## Documentation Conventions
-
 ## What is Elan?
 Elan is an open source social network site created by a group of outstanding enthusiasts in order to pass the Advanced Software Engineering course.
 
