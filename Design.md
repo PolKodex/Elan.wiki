@@ -1,7 +1,7 @@
 ## 
 
 ## UI mockup
-[Mockup](https://prnt.sc/la1sk4)
+![Mockup](https://image.ibb.co/njGwLq/pobrane.png)
 
 ## Basic User Stories
 * Jako potencjalny użytkownik chcę założyć konto, by móc korzystać z serwisu.
