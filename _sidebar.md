@@ -2,7 +2,7 @@
 * [Getting Started](Getting-Started)
 * [Design](Design)
 * [How It Works](How-It-Works)
-   * [Project Structure](Project-Structure)
+   * [Code Organization](Code-Organization)
    * [Azure Deployment](Azure-Deployment)
    * [Frameworks & Tools](Frameworks-&-Tools)
    * [IdentityServer4 configuration](IdentityServer4-configuration)
