@@ -1,3 +1,10 @@
-* Overview
-   * [How to deploy to Azure](How-to-deploy-to-Azure)
-* [IdentityServer4 configuration](IdentityServer4-configuration)
+* [Home](Home)
+* [Getting Started](Getting Started)
+* [Design](Design)
+* [How It Works](How It Works)
+   * [Project Structure](Project Structure)
+   * [Azure Deployment](Azure Deployment)
+   * [Frameworks & Tools](Frameworks & Tools)
+   * [IdentityServer4 configuration](IdentityServer4-configuration)
+* [How To Use](How To Use)
+* [Release Notes](Release Notes)
