@@ -1,5 +1,3 @@
-# Getting Started
-
 ## Work in progress
 Current and planned tasks are available in [Trello Work Managment](https://trello.com/b/rC9T9aUD/zio-elan)
 
