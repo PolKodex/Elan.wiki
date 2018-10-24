@@ -1,4 +1,4 @@
-![Image Test](https://ibb.co/ebVZ6V)
+## 
 
 ## UI mockup
 [Mockup](https://prnt.sc/la1sk4)
