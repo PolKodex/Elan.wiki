@@ -5,5 +5,6 @@
    * [Code Organization](Code-Organization)
    * [Azure Deployment](Azure-Deployment)
    * [Frameworks & Tools](Frameworks-&-Tools)
+* [Issue Tracking](Issue-Tracking)
 * [How To Use](How-To-Use)
 * [Release Notes](Release-Notes)
