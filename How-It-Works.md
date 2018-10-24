@@ -1,4 +1,4 @@
 ## Main assumptions
-1. Application is created using [.Net core](https://www.microsoft.com/net) framework and [C# language](https://docs.microsoft.com/pl-pl/dotnet/csharp/)
-2. Frontend is created using [ReactJS](https://reactjs.org/) framework
-3. The look of website is created using [Bootstrap library](https://getbootstrap.com/)
+1. [ASP.NET Core](https://www.microsoft.com/net) and [C#](https://docs.microsoft.com/pl-pl/dotnet/csharp/) for cross-platform server-side code
+2. [ReactJS](https://reactjs.org/) for client-side code
+3. [Bootstrap](https://getbootstrap.com/) for layout and styling
