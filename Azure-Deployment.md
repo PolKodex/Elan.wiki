@@ -1,4 +1,4 @@
-# How to deploy to Azure
+## How to deploy to Azure
 
 Currently (as for 24.10.2018) recommended deployment is done via Visual Studio publishing mechanism.
 GitHub continous development integration is bugged and fails on automated deployment.
