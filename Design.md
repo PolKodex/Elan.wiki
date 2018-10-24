@@ -1,4 +1,7 @@
-## 
+## Application Architecture
+![Architecture](https://image.ibb.co/djU3iA/architecture.png)
+
+## Use Case Diagram
 
 ## UI mockup
 ![Mockup](https://image.ibb.co/njGwLq/pobrane.png)
