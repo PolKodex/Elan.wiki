@@ -5,6 +5,6 @@
    * [Code Organization](Code-Organization)
    * [Azure Deployment](Azure-Deployment)
    * [Frameworks & Tools](Frameworks-&-Tools)
-   * [IdentityServer4 configuration](IdentityServer4-configuration)
+     * [IdentityServer4 configuration](IdentityServer4-configuration)
 * [How To Use](How-To-Use)
 * [Release Notes](Release-Notes)
