@@ -11,7 +11,7 @@ Current version of application - [Elan Website](http://elan-dev.azurewebsites.ne
 * **How It Works** - main node of technical documentation with basic info (more details in children sections)
   * **Code Organization** - code structure description
   * **Azure Deployment**
-  * **Frameworks & Tools** - main node of descriptions of used technologies
+  * **Frameworks & Tools** - main node of used technologies descriptions
 * **Issue Tracking** - issues and solutions 
 * **How To Use** - main node of user documentation
 * **Release Notes** - versions descriptions
