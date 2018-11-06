@@ -1,5 +1,6 @@
 * [Home](Home)
 * [Getting Started](Getting-Started)
+* [User Interface](User-Interface)
 * [Design](Design)
 * [How It Works](How-It-Works)
    * [Code Organization](Code-Organization)
