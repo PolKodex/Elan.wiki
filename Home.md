@@ -1,7 +1,9 @@
 # Welcome to the Elan wiki!
 
 ## What is Elan?
-Elan is an open source social network site created by a group of outstanding enthusiasts in order to pass the Advanced Software Engineering course.
+Elan is an open source social network site created by a group of outstanding enthusiasts in order to pass the Advanced Software Engineering course. It provides basic social functionalities like ability to invite someone to user’s friends list, real-time chatting, posting and commenting posts on a “wall”.
+
+Main technology stack used to develop this project contains of [ASP.NET Core 2.1](https://github.com/aspnet/AspNetCore) on the backend side along with [ReactJS](https://reactjs.org/) on the frontend. Application is regularly deployed to Azure. Real-time messaging was successfully implemented thanks to usage [SignalR](https://github.com/aspnet/SignalR)
 
 ## Why Elan is better?
 We don't know yet :-(
