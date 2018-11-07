@@ -1,16 +1,2 @@
 ## Project structure
-* Account
-  * Contracts
-  * Models
-  * Services
-* Common
-  * Exceptions
-  * Models
-* Data
-  * Migrations
-  * Models
-    * Acoount
-* Web
-  * ClientApp
-  * Controllers
-  * Pages
+![projectStructure](https://image.ibb.co/nvHC8V/Screenshot-58.png)
